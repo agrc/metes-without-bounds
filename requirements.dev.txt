@@ -3,4 +3,4 @@ pytest-instafail==0.5.0
 pytest-mock==3.17.0
 pytest-watch==4.2.0
 pytest==9.2.0
-ruff==0.17.4
+ruff==0.17.8
